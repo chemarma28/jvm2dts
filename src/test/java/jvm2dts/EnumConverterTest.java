@@ -6,7 +6,7 @@ import static java.util.Collections.emptyMap;
 import static org.assertj.core.api.Assertions.assertThat;
 
 class EnumConverterTest {
-  private final Converter converter = new Converter(new TypeMapper(emptyMap()));
+  private final Converter converter = new Converter(new TypeMapper(emptyMap()), false);
 
   @Test
   void convertEnum() {

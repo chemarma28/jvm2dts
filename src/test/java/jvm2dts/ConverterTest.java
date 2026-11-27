@@ -8,7 +8,7 @@ import static java.util.Collections.emptyMap;
 import static org.assertj.core.api.Assertions.assertThat;
 
 public class ConverterTest {
-  private final Converter converter = new Converter(new TypeMapper(emptyMap()));
+  private final Converter converter = new Converter(new TypeMapper(emptyMap()), false);
 
   @Test
   void collections() {
